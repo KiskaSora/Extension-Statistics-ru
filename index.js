@@ -34,7 +34,7 @@ const DEFAULT_SETTINGS = {
     autoGenerateReports: true,
     showNotifications: true,
     dormantDaysThreshold: 30,
-    language: 'zh',
+    language: 'ru',
     lastCheckDate: null,
     version: '1.0.0',
     countHiddenMessages: false,
@@ -244,7 +244,7 @@ function saveSettings() {
     settings.autoGenerateReports = document.getElementById('statistics_auto_generate')?.checked ?? true;
     settings.showNotifications = document.getElementById('statistics_show_notifications')?.checked ?? true;
     settings.dormantDaysThreshold = parseInt(document.getElementById('statistics_dormant_days')?.value || '30', 10);
-    settings.language = document.getElementById('statistics_language')?.value || 'zh';
+    settings.language = document.getElementById('statistics_language')?.value || 'ru';
 
     // Hidden messages
     settings.countHiddenMessages = document.getElementById('statistics_count_hidden')?.checked ?? false;
